@@ -34,7 +34,7 @@ The dataset is not in this repository because of its size (about 817 MB) and its
 
 **[550K Spotify Songs: Audio, Lyrics & Genres](https://www.kaggle.com/datasets/serkantysz/550k-spotify-songs-audio-lyrics-and-genres)** (license: CC BY-NC-SA 4.0)
 
-Save the file as `songs.csv` in the project folder, next to the notebook. The notebook uses the `lyrics`, `genre`, `name`, and `artists` columns.
+Save the file as `songs.csv` in the project folder, next to the notebook. The notebook uses the `lyrics`, `genre`, and `name` columns.
 
 ## Setup
 
@@ -50,9 +50,10 @@ The dataset has about 550,000 songs with full lyrics, so loading it takes severa
 
 ## How to run
 
-1. Download the dataset and place `songs.csv` in the project folder.
-2. Open `genreClassification.ipynb` and run the cells from top to bottom.
-3. The notebook prints the tuning results, test results, per-genre reports, and confusion matrices, and writes `error_audit_50_samples.csv`.
+1. Clone the repository and install the packages (see Setup).
+2. Download the dataset and save it as `songs.csv` (next to the notebook when running locally, or in the root of your Google Drive when using Colab).
+3. In the notebook's first cell, set the data path to `songs.csv` when running locally, or mount Google Drive when using Colab.
+4. Run all cells from top to bottom in order. The notebook prints all of the results.
 
 ## Method summary
 
