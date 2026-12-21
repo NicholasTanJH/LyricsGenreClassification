@@ -26,7 +26,7 @@ Bigrams gave a small improvement (+0.007 macro-F1). Removing fillers made no mea
 | File | Description |
 |---|---|
 | `genreClassification.ipynb` | Full pipeline: cleaning, splitting, TF-IDF, tuning, test evaluation, filler filtering, error analysis |
-| `STAT4910_Final_Report.pdf` | Project report |
+| `STAT4910_Genre_Classification.pdf` | Project report |
 
 ## Dataset (not included)
 
